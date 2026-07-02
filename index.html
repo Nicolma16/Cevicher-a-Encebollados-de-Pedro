@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encebollados de Pedro</title>
+    <link href="css/estilos.css" rel="stylesheet"/>
+</head>
+<body>
+    <header class="titulo">
+        <img src="imagenes/logo-edp.png" alt="">
+    </header>
+    
+    <header class="menu">
+        <nav>
+            <a href="#" id="link-menu" class="nav-link active">Menú</a>
+            <a href="#" id="link-promociones" class="nav-link">Promociones</a>
+        </nav>
+    </header>
+
+<main>
+    <section id="menu" class="contenido-seccion activa">
+        <nav class="filtros-menu">
+            <button class="filtro-btn active" onclick="filtrar('todos')">Todos</button>
+            <button class="filtro-btn" onclick="filtrar('encebollados')">Encebollados</button>
+            <button class="filtro-btn" onclick="filtrar('ceviches')">Ceviches</button>
+            <button class="filtro-btn" onclick="filtrar('combos')"><span translate="no">Combos</span></button>
+            <button class="filtro-btn" onclick="filtrar('secos')">Secos</button>
+        </nav>
+
+    <div class="caja-menu">
+        <div class="producto-card encebollados">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Encebollado</h3>
+                <p class="descripcion">Encebollado Entero</p>
+                <span class="precio">$2.75<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Encebollado Medio</p>
+                <span class="precio">$2.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card encebollados">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Encebollado Mixto(Camarón o Concha)</h3>
+                <p class="descripcion">Entero Mixto</p>
+                <span class="precio">$4.50<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Medio Mixto</p>
+                <span class="precio">$3.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card encebollados">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Levanta Muertos(Encebollado Mixto con Camaron y Concha)</h3>
+                <p class="descripcion">Entero Mixto</p>
+                <span class="precio">$5.50<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Medio Mixto</p>
+                <span class="precio">$4.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+
+        <div class="producto-card ceviches">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Ceviche de Camarón</h3>
+                <p class="descripcion">Ceviche entero de camarón mas porción de arroz</p>
+                <span class="precio">$7.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Ceviche medio de camarón mas porción de arroz</p>
+                <span class="precio">$4.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card ceviches">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Ceviche de Concha</h3>
+                <p class="descripcion">Ceviche entero de concha mas porción de arroz</p>
+                <span class="precio">$7.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Ceviche medio de concha mas porción de arroz</p>
+                <span class="precio">$5.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card ceviches">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Ceviche Mixto(Camarón y Concha)</h3>
+                <p class="descripcion">Ceviche mixto entero mas porción de arroz</p>
+                <span class="precio">$8.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Ceviche medio mixto mas porción de arroz</p>
+                <span class="precio">$6.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+         
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 1</h3>
+                <p class="descripcion">1/2Encebollado + 1/2Guatita</p>
+                <span class="precio">$3.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 2</h3>
+                <p class="descripcion">1/2Encebollado + 1/2Arroz Mixto</p>
+                <span class="precio">$3.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 3</h3>
+                <p class="descripcion">1/2Encebollado + 1/2Bandera</p>
+                <span class="precio">$5.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 4</h3>
+                <p class="descripcion">1/2Encebollado + 1/2Pollo al jugo</p>
+                <span class="precio">$3.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 5</h3>
+                <p class="descripcion">1/2Encebollado + 1/2Carne al jugo</p>
+                <span class="precio">$3.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 6</h3>
+                <p class="descripcion">1/2Encebollado + 1/2Encocado(Pescado o Camarón)</p>
+                <span class="precio">$3.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 7</h3>
+                <p class="descripcion">1/2Encebollado + 1/2Carne Apanada</p>
+                <span class="precio">$3.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 8</h3>
+                <p class="descripcion">1/2Encebollado + 1/2Camarones Apanados</p>
+                <span class="precio">$8.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 9</h3>
+                <p class="descripcion">1/2Ceviche + 1/2Arrox Mixto</p>
+                <span class="precio">$5.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card combos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Combo 10</h3>
+                <p class="descripcion">1/2Ceviche + 1/2Bandera</p>
+                <span class="precio">$7.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+
+        <div class="producto-card secos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Guatita</h3>
+                <p class="descripcion">Guatita Entera</p>
+                <span class="precio">$2.75<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Guatita media</p>
+                <span class="precio">$2.00<small>($0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card secos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Bandera</h3>
+                <p class="descripcion">Bandera Entera</p>
+                <span class="precio">$6.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Bandera pequeña</p>
+                <span class="precio">$4.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card secos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Seco de Pollo</h3>
+                <p class="descripcion">Seco de pollo Entero</p>
+                <span class="precio">$2.75<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Seco de pollo pequeño</p>
+                <span class="precio">$2.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card secos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Encocado(Pescado o Camarón)</h3>
+                <p class="descripcion">Encocado Entero de pescado</p>
+                <span class="precio">$3.50<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Encocado Entero de camarón</p>
+                <span class="precio">$4.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Encocado pequeño de pescado</p>
+                <span class="precio">$2.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Encocado pequeño de camarón</p>
+                <span class="precio">$2.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card secos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Carne al jugo</h3>
+                <p class="descripcion">Carne al jugo Entera</p>
+                <span class="precio">$2.75<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Carne al jugo pequeña</p>
+                <span class="precio">$2.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card secos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Carne Apanada</h3>
+                <p class="descripcion">Carne Apanada Entera</p>
+                <span class="precio">$3.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Carne Apanada pequeña</p>
+                <span class="precio">$2.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card secos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Camarones Apanados</h3>
+                <p class="descripcion">Camarones Apanados entero</p>
+                <span class="precio">$7.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Camarones Apanados medio</p>
+                <span class="precio">$5.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Camarones Apanados pequeño</p>
+                <span class="precio">$3.00<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+        <div class="producto-card secos">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Arroz Mixto</h3>
+                <p class="descripcion">Arroz Mixto entero</p>
+                <span class="precio">$7.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Arroz Mixto medio</p>
+                <span class="precio">$5.00<small>(+ $0.25 para llevar)</small></span>
+                <p class="descripcion">Arroz Mixto pequeño</p>
+                <span class="precio">$2.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Añadir a carrito</button>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section id="promociones" class="contenido-seccion">
+        <div class="caja-menu">
+         <div class="producto-card">
+            <img src="imagenes/logo-edp.png" alt="Encebollado Mixto">
+            <div class="producto-info">
+                <h3>Encebollado Mixto</h3>
+                <p class="descripcion">Delicioso encebollado con pescado fresco y camarón.</p>
+                <span class="precio">$5.50<small>(+ $0.25 para llevar)</small></span>
+                <button class="btn-pedir">Pedir por WhatsApp</button>
+            </div>
+        </div>
+        </div>
+    </section>
+</main>
+
+    <script src="java/menu.js"></script>
+</body>
+</html>
